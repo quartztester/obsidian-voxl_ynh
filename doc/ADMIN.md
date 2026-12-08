@@ -2,7 +2,7 @@
 
 ## Where the vault lives
 
-The vault is `/home/yunohost.app/obsidian/vault`. Users allowed on the app can mount
+The vault is `/home/yunohost.app/obsidian-voxl/vault`. Users allowed on the app can mount
 it over SFTP to edit notes with a local editor; everything Obsidian itself stores
 (settings, plugins, workspaces) sits next to it in that data directory.
 
@@ -78,3 +78,13 @@ install directory, and disappears with the app.
 
 Obsidian Sync, the plugin store and community themes need outbound internet access
 from the server.
+
+## Video encoding
+
+The stream encodes on the CPU (H.264/x264): no GPU is needed, but expect about
+1.5 cores for a busy desktop.
+
+## Licensing
+
+The packaging is AGPL-3.0. Obsidian itself is proprietary software distributed by
+Dynalist Inc.; this package only downloads the official upstream release.

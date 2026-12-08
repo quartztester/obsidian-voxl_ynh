@@ -2,7 +2,7 @@
 
 ## Où vit le coffre
 
-Le coffre est `/home/yunohost.app/obsidian/vault`. Les utilisateurs autorisés sur
+Le coffre est `/home/yunohost.app/obsidian-voxl/vault`. Les utilisateurs autorisés sur
 l'application peuvent le monter en SFTP pour éditer les notes avec un éditeur local ;
 tout ce qu'Obsidian stocke lui-même (réglages, greffons, espaces de travail) se trouve
 à côté, dans le même dossier de données.
@@ -81,3 +81,14 @@ serveur de diffusion (voxl) est compilé depuis la crate épinglée dans
 
 Obsidian Sync, la boutique de greffons et les thèmes communautaires nécessitent un
 accès internet sortant depuis le serveur.
+
+## Encodage vidéo
+
+Le flux est encodé par processeur (H.264/x264) : aucun GPU n'est nécessaire, mais
+comptez environ 1,5 cœur pour un bureau actif.
+
+## Licence
+
+L'empaquetage est en AGPL-3.0. Obsidian lui-même est un logiciel propriétaire
+distribué par Dynalist Inc. ; ce paquet se contente de télécharger la version
+officielle amont.

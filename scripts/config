@@ -2,8 +2,6 @@
 
 source /usr/share/yunohost/helpers
 
-ynh_abort_if_errors
-
 # The desktop size lives in the launcher, so re-render it after settings are applied.
 # The panel's services list then restarts the app so the new size takes effect.
 ynh_app_config_apply() {
